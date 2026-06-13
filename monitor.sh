@@ -1,0 +1,27 @@
+#!/bin/bash
+
+echo "===== SYSTEM HEALTH REPORT ====="
+
+echo ""
+echo "Hostname:"
+hostname
+
+echo ""
+echo "Current User:"
+whoami
+
+echo ""
+echo "Disk Usage:"
+df -h
+
+echo ""
+echo "Memory Usage:"
+free -h
+
+echo ""
+echo "System Uptime:"
+uptime
+
+echo ""
+echo "Logged In Users:"
+who
